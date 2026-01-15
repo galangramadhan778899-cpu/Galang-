@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biodata Galang Ramadhan</title>
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #0a0a1a, #000000);
+      color: #e0e0ff;
+      scroll-behavior: smooth;
+    }
+
+    nav {
+      width: 100%;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background: rgba(0, 0, 30, 0.6);
+      backdrop-filter: blur(12px);
+      padding: 15px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(0, 150, 255, 0.25);
+      z-index: 1000;
+    }
+
+    nav h1 {
+      font-size: 22px;
+      color: #00bfff;
+      text-shadow: 0 0 10px #0099ff;
+      letter-spacing: 1.5px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      color: #e8e8ff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+      padding-bottom: 3px;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      color: #00bfff;
+      border-bottom: 2px solid #00bfff;
+      text-shadow: 0 0 8px #00bfff;
+    }
+
+    section {
+      padding: 100px 12%;
+      min-height: 100vh;
+    }
+
+    .intro-text h2 {
+      font-size: 42px;
+      margin-bottom: 15px;
+      color: #00bfff;
+      text-shadow: 0 0 15px #00bfff;
+    }
+
+    .intro-text p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #cfd3ff;
+    }
+
+    img {
+      width: 150px;
+      border-radius: 15px;
+      box-shadow: 0 0 18px #007acc;
+      border: 2px solid #00bfff;
+      margin-top: 20px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+
+    .skill-card {
+      background: rgba(0, 20, 40, 0.5);
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      transition: 0.3s;
+      border: 1px solid rgba(0, 150, 255, 0.2);
+      box-shadow: 0 0 15px rgba(0, 150, 255, 0.15);
+    }
+
+    .skill-card:hover {
+      background: rgba(0, 100, 255, 0.15);
+      transform: translateY(-8px);
+      box-shadow: 0 0 25px rgba(0, 150, 255, 0.4);
+    }
+
+    h2 {
+      color: #00bfff !important;
+      text-shadow: 0 0 12px #0099ff;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .contact a {
+      color: #00bfff;
+      text-decoration: none;
+      border: 2px solid #00bfff;
+      padding: 10px 25px;
+      border-radius: 25px;
+      transition: 0.3s;
+      display: inline-block;
+      margin-top: 20px;
+      box-shadow: 0 0 12px rgba(0, 150, 255, 0.2);
+    }
+
+    .contact a:hover {
+l      background: #00bfff;
+      color: #021018;
+      box-shadow: 0 0 20px #00bfff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 40, 0.4);
+      border-top: 1px solid rgba(0, 150, 255, 0.2);
+      color: #a8baff;
+    }
+  </style>
+</head>
+
+<body>
+  <nav id="navbar">
+    <h1>Galang Ramadhan</h1>
+    <ul>
+      <li><a href="#home" class="active">Beranda</a></li>
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#skills">Keahlian</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <section id="home" class="intro" data-aos="fade-right">
+    <div class="intro-text">
+      <h2>Halo, Saya Galang Ramadhan</h2>
+      <p>
+        Seorang pelajar yang antusias di bidang teknologi, jaringan komputer, dan desain web.
+      </p>
+    </div>
+    <img src="https://i.ibb.co.com/HfF5P1C5/IMG-20251119-WA0002.jpg" alt="Foto Profil">
+  </section>
+
+  <section id="about" data-aos="fade-right">
+    <h2>Tentang Saya</h2>
+    <p style="text-align:center; font-size:18px; line-height:1.7;">
+      Saya memiliki ketertarikan besar pada dunia teknologi dan desain digital.
+    </p>
+  </section>
+
+  <section id="skills" data-aos="fade-left">
+    <h2>Keahlian Saya</h2>
+    <div class="skills">
+      <div class="skill-card">
+        <h3>Jaringan Mikrotik</h3>
+        <p>Konfigurasi router dan jaringan.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Web Design</h3>
+        <p>Membuat tampilan web modern.</p>
+      </div>
+      <div class="skill-card">
+        <h3>HTML, CSS, JavaScript</h3>
+        <p>Interaksi dan animasi website.</p>
+      </div>
+      <div class="skill-card">
+        <h3>UI/UX</h3>
+        <p>Desain interface yang menarik.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" data-aos="fade-right">
+    <h2>Hubungi Saya</h2>
+    <p style="margin: 15px 0;">Ingin berkolaborasi atau sekadar menyapa? Jangan ragu hubungi saya melalui sosial media berikut:</p>
+
+    <div style="margin-top:20px; display:flex; flex-direction:column; gap:12px; align-items:center;">
+      <a href="mailto:galang@example.com">Kirim Email</a>
+      <a href="https://instagram.com/galangramadhan⚕️" target="_blank">Instagram Saya</a>
+      <a href="https://tiktok.com/@username_tiktok" target="_blank">TikTok Saya</a>
+    </div>
+
+    <section id="motivasi" class="contact" data-aos="fade-left" style="margin-top:50px;">
+      <h2>Motivasi</h2>
+      <p style="margin:15px 0; font-size:18px; line-height:1.6; max-width:700px; margin:auto;">
+        "Jangan berhenti hanya karena orang lain meremehkanmu. Terus maju, karena yang tahu seberapa jauh kamu bisa melangkah hanyalah dirimu sendiri."
+      </p>
+    </section>
+  </section>
+
+  <footer>
+    © 2025 Galang Ramadhan — All Rights Reserved
+  </footer>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, offset: 80 });
+  </script>
+</body>
+</html>
